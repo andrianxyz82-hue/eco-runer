@@ -1,0 +1,57 @@
+=====================================
+  LOKASI FILE APK - ECO ROUTE PLANNER
+=====================================
+
+📍 PATH LENGKAP:
+C:\Users\FIXAR XPLOIT\Workspace\eco_route_planner\build\app\outputs\flutter-apk\app-release.apk
+
+📂 STRUKTUR FOLDER:
+eco_route_planner/
+└── build/
+    └── app/
+        └── outputs/
+            └── flutter-apk/
+                ├── app-release.apk        ← INI FILE APK NYA!
+                └── app-release.apk.sha1
+
+📁 CARA BUKA FOLDER:
+1. Copy command ini:
+   explorer "C:\Users\FIXAR XPLOIT\Workspace\eco_route_planner\build\app\outputs\flutter-apk"
+
+2. Paste di Command Prompt atau PowerShell
+
+3. Tekan Enter
+
+4. Folder akan terbuka, APK ada disitu!
+
+💾 INFO FILE:
+- Nama: app-release.apk
+- Size: ~18-22 MB
+- Format: Android Package (APK)
+- Min Android: 5.0 (API 21)
+
+📱 CARA INSTALL:
+1. Copy file app-release.apk ke HP Android
+   (via USB, Bluetooth, email, atau cloud)
+
+2. Di HP, buka file APK nya
+
+3. Tap "Install"
+
+4. Jika muncul "Install from Unknown Sources":
+   - Tap "Settings"
+   - Enable "Allow from this source"
+   - Kembali dan tap "Install" lagi
+
+5. Tunggu instalasi selesai
+
+6. Tap "Open" untuk jalankan app
+
+🔐 TEST LOGIN:
+Email: test@eco.com
+Password: test123
+
+=====================================
+BUILD DATE: 2025-11-18
+VERSION: 1.0.0+1
+=====================================
